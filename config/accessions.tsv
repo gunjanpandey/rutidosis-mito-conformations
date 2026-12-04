@@ -1,0 +1,10 @@
+type	accession	platform	description
+genome	PQ762199.1	-	R. leptorrhynchoides mitochondrion, complete genome (master circle, 286,808 bp)
+bioproject	PRJNA1179674	-	R. leptorrhynchoides genome project
+biosample	SAMN44500266	-	isolate AG116_Rl617_1_P2
+reads	SRR32030511	ONT PromethION	ONT reads, part 1 of 3
+reads	SRR32030510	ONT PromethION	ONT reads, part 2 of 3
+reads	SRR32030509	ONT PromethION	ONT reads, part 3 of 3
+reads	SRR32030508	PacBio Revio HiFi	HiFi reads, part 1 of 3
+reads	SRR32030507	PacBio Revio HiFi	HiFi reads, part 2 of 3
+reads	SRR32030506	PacBio Revio HiFi	HiFi reads, part 3 of 3

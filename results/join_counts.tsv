@@ -1,0 +1,11 @@
+join	read_runs	evidence_for	found_in	hifi_reads	ont_reads
+J01	1-15,036 > 6 kb repeat > 159,486+	large	large subgenome	761	42
+J02	1-15,036 > 6 kb repeat > 21,179+	master	master	13	1
+J03	...153,343 > 6 kb repeat > 159,486+	master	master	37	12
+J04	...153,343 > 6 kb repeat > 21,179+	excluded	excluded molecule	1	0
+J05	1-15,036 > 688 bp > 15,725-20,950	large	master + large subgenome	1204	51
+J06	15,725-20,950 > 228 bp > 159,486+	large	master + large subgenome	1200	60
+J07	80,428-94,554 > 228 bp > 59.5 kb repeat	small	master + small subgenome	1095	40
+J08	59.5 kb repeat > 688 bp > 80,428-94,554	small	master + small subgenome	816	25
+J09	15,725-20,950 > 228 bp > 59.5 kb repeat	master	master (and excluded molecule)	24	1
+J10	59.5 kb repeat > 688 bp > 15,725-20,950	master	master (and excluded molecule)	58	12

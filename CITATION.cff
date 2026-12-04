@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the article below."
+title: "Mitochondrial genome conformations of Rutidosis leptorrhynchoides: supplementary information"
+authors:
+  - family-names: Jordan
+    given-names: Rebecca
+    orcid: "https://orcid.org/0000-0002-4048-6792"
+    affiliation: "CSIRO Environment"
+  - family-names: Bachler
+    given-names: Andreas
+    affiliation: "CSIRO Environment"
+  - family-names: Court
+    given-names: Leon
+    affiliation: "CSIRO Environment"
+  - family-names: Hardy
+    given-names: Christopher M.
+    affiliation: "CSIRO Environment"
+  - family-names: Pavlova
+    given-names: Alexandra
+    affiliation: "School of Biological Sciences, Monash University"
+  - family-names: Young
+    given-names: Andrew
+    affiliation: "CSIRO National Collection & Marine Infrastructure"
+  - family-names: Rane
+    given-names: Rahul
+    affiliation: "CSIRO Health and Biosecurity; Macquarie University"
+  - family-names: Robledo-Ruiz
+    given-names: Diana A.
+    affiliation: "School of Biological Sciences, Monash University"
+  - family-names: Sinclair
+    given-names: Steve J.
+    affiliation: "Arthur Rylah Institute for Environmental Research, DEECA Victoria"
+  - family-names: Sunnucks
+    given-names: Paul
+    affiliation: "School of Biological Sciences, Monash University"
+  - family-names: Walsh
+    given-names: Tom
+    affiliation: "CSIRO Environment"
+  - family-names: Pandey
+    given-names: Gunjan
+    orcid: "https://orcid.org/0000-0002-3514-4624"
+    affiliation: "CSIRO Environment"
+repository-code: "https://github.com/agi-csiro/rutidosis-mito-conformations"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Nuclear and organelle genomes for the endangered Australian perennial daisy, Rutidosis leptorrhynchoides; a case study for self-incompatibility and conservation"
+  authors:
+    - family-names: Jordan
+      given-names: Rebecca
+    - family-names: Bachler
+      given-names: Andreas
+    - family-names: Court
+      given-names: Leon
+    - family-names: Hardy
+      given-names: Christopher M.
+    - family-names: Pavlova
+      given-names: Alexandra
+    - family-names: Young
+      given-names: Andrew
+    - family-names: Rane
+      given-names: Rahul
+    - family-names: Robledo-Ruiz
+      given-names: Diana A.
+    - family-names: Sinclair
+      given-names: Steve J.
+    - family-names: Sunnucks
+      given-names: Paul
+    - family-names: Walsh
+      given-names: Tom
+    - family-names: Pandey
+      given-names: Gunjan
+  journal: "JOURNAL (to be added)"
+  year: 2026
+  doi: "DOI (to be added)"
