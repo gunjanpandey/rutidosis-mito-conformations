@@ -40,7 +40,7 @@ authors:
     given-names: Gunjan
     orcid: "https://orcid.org/0000-0002-3514-4624"
     affiliation: "CSIRO Environment"
-repository-code: "https://github.com/agi-csiro/rutidosis-mito-conformations"
+repository-code: "https://github.com/gunjanpandey/rutidosis-mito-conformations"
 license: MIT
 preferred-citation:
   type: article
